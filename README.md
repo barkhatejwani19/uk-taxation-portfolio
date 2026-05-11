@@ -57,4 +57,4 @@ These models are built for educational and portfolio purposes. They do not const
 📫 [LinkedIn](https://www.linkedin.com/in/barkha-tejwani-4833a1358) | barkhatejwani19@gmail.com
 
 ---
-*Built as part of a UK accounting career portfolio targeting UK tax outsourcing and Big 4 firms.*
+*Built as part of a UK accounting and taxation portfolio demonstrating practical application of UK tax legislation.*
